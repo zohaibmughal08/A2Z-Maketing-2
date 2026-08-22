@@ -1,0 +1,6 @@
+{
+  "name": "A2Z Marketing - Islamabad Real Estate",
+  "description": "Premier real estate advisory specializing in Islamabad CDA sectors, NOC confirmed societies, Faisal Jewel luxury apartments, and legal transfer services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
